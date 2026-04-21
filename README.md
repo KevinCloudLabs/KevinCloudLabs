@@ -62,7 +62,7 @@ Features:
 - Fully automated CI/CD pipeline  
 - Infrastructure managed through Terraform  
 
-Live Site: ([resume.kevinlutes.com](https://resume.kevinlutes.com/))
+Live Site: https://resume.kevinlutes.com/
 
 ---
 
@@ -90,8 +90,8 @@ Live Site: ([resume.kevinlutes.com](https://resume.kevinlutes.com/))
 ## 📫 Connect With Me
 
 GitHub: https://github.com/KevinCloudLabs 
-LinkedIn: (www.linkedin.com/in/kevin-lutes-52b14a3b0)  
-Portfolio: (https://resume.kevinlutes.com/)
+LinkedIn: www.linkedin.com/in/kevin-lutes-52b14a3b0  
+Portfolio: https://resume.kevinlutes.com/
 
 ---
 

@@ -62,7 +62,6 @@ Features:
 - Fully automated CI/CD pipeline  
 - Infrastructure managed through Terraform  
 
-Repo: ([add your repo link](https://github.com/KevinCloudLabs/aws-cloud-reumse-challenge))  
 Live Site: ([resume.kevinlutes.com](https://resume.kevinlutes.com/))
 
 ---
@@ -92,7 +91,7 @@ Live Site: ([resume.kevinlutes.com](https://resume.kevinlutes.com/))
 
 GitHub: https://github.com/KevinCloudLabs 
 LinkedIn: (www.linkedin.com/in/kevin-lutes-52b14a3b0)  
-Portfolio: ([your site here](https://resume.kevinlutes.com/))
+Portfolio: (https://resume.kevinlutes.com/)
 
 ---
 

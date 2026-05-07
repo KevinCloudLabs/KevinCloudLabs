@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Kevin Lutes
+# Hi, I'm Kevin Lutes
 
 **Aspiring Cloud Engineer | AWS | Terraform | CI/CD | Python**
 

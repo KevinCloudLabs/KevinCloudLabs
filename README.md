@@ -1,98 +1,91 @@
 # Hi, I'm Kevin Lutes
 
-**Aspiring Cloud Engineer | AWS | Terraform | CI/CD | Python**
+**IT Support & Infrastructure | Networking | Windows Server | AWS | Terraform**
 
-I build real infrastructure, break it, fix it, and document the process.  
-Currently focused on AWS and Infrastructure as Code through hands-on projects.
+CompTIA A+, Network+, and AWS Solutions Architect certified, with the RHCSA scheduled for January 2027.
+I build hands-on labs across Windows Server, networking, Linux, and AWS.
 
 ---
 
 ## 🚀 About Me
 
-- 🌎 Based in Los Angles, CA — open to entry-level Cloud roles
-- ☁️ Building real-world AWS infrastructure (S3, CloudFront, Route 53, Lambda)
-- 🧱 Learning Infrastructure as Code with Terraform
-- 🔄 Implementing CI/CD pipelines using GitHub Actions
-- 📈 Focused on understanding why things work — not just making them work
+- 🌎 Based in Woodland Hills, CA, open to IT support, field IT, and infrastructure roles
+- 🖥️ Support devices, POS, printers, Wi-Fi, and a supervised iPad fleet (Apple Business Manager and Meraki Systems Manager) where downtime stops the business
+- 🔌 Build physical and virtual network labs: managed switch, router, VLANs, and firewall rules
+- ☁️ Deploy AWS infrastructure with Terraform and GitHub Actions
+- 📈 Focused on understanding why things work, not just making them work
 
 ---
 
-## 🛠️ Tech Stack
+## 🎓 Certifications
 
-### Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-
-### CI/CD & Automation
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-
-### Version Control
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+- AWS Certified Solutions Architect, Associate
+- CompTIA Network+
+- CompTIA A+
+- RHCSA, Red Hat Certified System Administrator (exam scheduled January 2027)
 
 ---
 
-## 🏗️ Featured Project
+## 🛠️ Skills
 
-### 🌐 Cloud Resume Challenge
-Fully deployed serverless resume website using AWS + Infrastructure as Code
-
-Architecture:
-- Amazon S3 — hosts static website files  
-- CloudFront — CDN for global delivery, HTTPS, caching, and security  
-- Route 53 — custom domain + DNS routing  
-- AWS Lambda — serverless backend for visitor counter API  
-- DynamoDB — stores visitor count  
-- API Gateway / Function URL — exposes Lambda endpoint  
-- GitHub Actions — CI/CD pipeline for automated deployments  
-- Terraform — infrastructure defined as code  
-
-Why these services:
-- CloudFront improves global performance and adds security layers  
-- S3 provides low-cost static hosting  
-- Lambda removes server management entirely  
-- DynamoDB enables fast, scalable data storage  
-- Terraform ensures reproducible infrastructure  
-- GitHub Actions automates deployments end-to-end  
-
-Features:
-- Live resume website with custom domain  
-- HTTPS secured via AWS Certificate Manager  
-- Serverless visitor counter  
-- Fully automated CI/CD pipeline  
-- Infrastructure managed through Terraform  
-
-Live Site: https://resume.kevinlutes.com/
+| Area | Tools and topics |
+| --- | --- |
+| End-User & Devices | Windows 10/11, macOS, iOS/iPadOS, hardware diagnostics and repair, POS systems, printers |
+| Mobile & Endpoint Management | Apple Business Manager, Meraki Systems Manager, device enrollment, asset tracking and lifecycle |
+| Networking | LAN/WAN, Wi-Fi, TCP/IP, DNS, DHCP, VLANs, subnetting, firewalls, VPN |
+| Systems & Identity | Windows Server, Active Directory, Group Policy, Linux (RHEL), PowerShell, Bash |
+| Cloud & Tools | AWS, Terraform, GitHub Actions, Git, CloudWatch |
 
 ---
 
-## 📊 What I Can Do
+## 🏗️ Featured Project: Cloud Resume Challenge
 
-- Deploy static websites using AWS S3 + CloudFront  
-- Build serverless APIs with AWS Lambda  
-- Provision infrastructure using Terraform  
-- Create CI/CD pipelines with GitHub Actions  
-- Configure domains and DNS using Route 53  
-- Debug cloud infrastructure using logs and monitoring tools  
-- Work with Git workflows professionally  
+A fully deployed serverless resume website, built with AWS and Infrastructure as Code.
+
+**Live site:** https://resume.kevinlutes.com/
+
+### Architecture
+
+- **Amazon S3:** hosts the static website files
+- **CloudFront:** CDN for global delivery, HTTPS, caching, and security
+- **Route 53:** custom domain and DNS routing
+- **AWS Certificate Manager:** TLS certificate for HTTPS
+- **AWS Lambda:** serverless backend for the visitor counter API
+- **DynamoDB:** stores the visitor count
+- **API Gateway / Function URL:** exposes the Lambda endpoint
+- **Terraform:** all infrastructure defined as code
+- **GitHub Actions:** CI/CD pipeline for automated deployments
+
+### Why these services
+
+- S3 provides low-cost static hosting
+- CloudFront improves performance and adds a security layer in front of S3
+- Lambda and DynamoDB remove server management for the backend
+- Terraform makes the infrastructure reproducible
+- GitHub Actions deploys every change automatically
 
 ---
 
-## 🧠 How I Learn
+## 🧪 Other Labs
 
-- I build real projects from scratch  
-- I break things and fix them  
-- I document every issue and solution  
-- I focus on understanding why, not just how  
+- **Windows Server & Active Directory:** domain with OUs, users, and security groups; DNS, DHCP, and Group Policy; PowerShell for admin tasks
+- **Network Labs:** home network with a managed switch and router (VLAN segmentation, subnet planning, routing and firewall rules), plus inter-VLAN routing in Cisco Packet Tracer
+- **AWS Networking & Security:** multi-AZ VPC with public and private subnets, NAT, VPC peering, bastion host, security groups, NACLs, and VPC Flow Logs, all in Terraform
+- **Linux & Automation:** RHEL and Amazon Linux administration over SSH, deployments with GitHub Actions, troubleshooting with CloudWatch logs
+
+---
+
+## 🧠 How I Work
+
+- Build real projects from scratch
+- Check the physical layer first, then work up
+- Document every issue and its fix
+- Focus on understanding why, not just how
 
 ---
 
 ## 📫 Connect With Me
 
-GitHub: https://github.com/KevinCloudLabs 
-LinkedIn: www.linkedin.com/in/kevin-lutes-52b14a3b0  
-Portfolio: https://resume.kevinlutes.com/
-
----
-
-⭐ Currently building and improving real-world cloud infrastructure projects
+- GitHub: https://github.com/KevinCloudLabs
+- LinkedIn: https://www.linkedin.com/in/kevin-lutes-52b14a3b0
+- Portfolio: https://resume.kevinlutes.com/
